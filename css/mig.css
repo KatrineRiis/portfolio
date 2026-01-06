@@ -1,0 +1,225 @@
+/***Mobile***/
+@media (max-width: 800px) {
+  .hej_img {
+    position: absolute;
+    top: 50px;
+    width: 200px;
+    height: auto;
+  }
+
+  .grid_1_1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .tekst_container {
+    max-width: 400px;
+    margin-left: 10px;
+    background-color: aliceblue;
+    border-radius: 5%;
+    padding: 20px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+  }
+
+  .portraet_container {
+    order: -1;
+    justify-self: center;
+  }
+
+  .portraet {
+    width: 400px;
+    height: auto;
+    margin-top: 100px;
+    margin-right: 5px;
+  }
+
+  h1 {
+    font-family: "tiny";
+    color: #ff6889;
+    text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+  }
+
+  p {
+    font-family: "jersey";
+    font-size: 1.1rem;
+    width: 55ch;
+  }
+
+  hr {
+    border: none;
+    height: 2px;
+    background-color: #292929;
+    margin: 20px 0px;
+    margin-bottom: 90px;
+  }
+
+  .train_container {
+    position: relative;
+  }
+
+  .train {
+    position: absolute;
+    bottom: calc(100% - 115px);
+    left: 0;
+    z-index: 2;
+    width: 300px;
+    height: auto;
+    animation: moveTrain 20s linear infinite;
+  }
+
+  .skills_overskrift {
+    color: #ff6889;
+    text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+    margin-left: 30px;
+  }
+  .skills_ul {
+    font-family: "jersey";
+    list-style: none;
+    margin-left: 30px;
+    padding: 0; /* ingen default padding*/
+    font-size: 1.5rem;
+    margin-top: 100px;
+  }
+
+  .skills_ul li {
+    display: flex;
+    align-items: flex-start; /* tekst øverst*/
+    gap: 10px;
+    margin: 5px 0; /* spacing */
+    margin-top: -80px; /*align img til li*/
+  }
+
+  .li_img {
+    width: 200px;
+    height: auto;
+    margin-top: -75px; /*align img til li*/
+  }
+}
+/* Keyframes */
+@keyframes moveTrain {
+  from {
+    transform: translateX(100vw);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/****desktop****/
+@media (min-width: 800px) {
+  .grid_1_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .tekst_container {
+    max-width: 800px;
+    margin-left: 50px;
+    margin-top: 250px;
+    background-color: aliceblue;
+    border-radius: 5%;
+    padding: 50px;
+    margin-bottom: 100px;
+  }
+
+  .hej_img {
+    position: absolute;
+    width: 400px;
+    height: auto;
+    margin-top: 150px;
+  }
+
+  .portraet_container {
+    justify-self: start;
+  }
+
+  .portraet {
+    width: 800px;
+    height: auto;
+    margin-top: 280px;
+  }
+
+  h1 {
+    color: #ff6889;
+    text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+    font-size: 3rem;
+    font-family: "tiny";
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-family: "jersey";
+    font-size: 1.8rem;
+    width: 60ch;
+  }
+
+  hr {
+    border: none;
+    height: 2px;
+    background-color: #000; /* change color */
+    margin: 20px 0px;
+    margin-bottom: 90px;
+  }
+
+  .skills_overskrift {
+    color: #ff6889;
+    text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+    text-align: center;
+    font-size: 4rem;
+  }
+  .skills_ul {
+    font-family: "jersey";
+    list-style: none;
+    margin-left: 290px;
+    padding: 0; /* ingen default padding*/
+    font-size: 3rem;
+    margin-top: 100px;
+  }
+  .skills_ul li {
+    display: flex;
+    align-items: flex-start; /* tekst øverst*/
+    gap: 10px;
+    margin: 5px 0; /* spacing */
+    margin-top: -80px; /*align img til li*/
+    margin-left: 340px;
+  }
+
+  .li_img {
+    width: 250px;
+    height: auto;
+    margin-top: -75px; /*align img til li*/
+  }
+
+  .train_container {
+    position: relative;
+  }
+
+  hr {
+    margin-bottom: 150px;
+  }
+
+  .train {
+    position: absolute;
+    bottom: calc(100% - 190px);
+    left: 0;
+    z-index: 2;
+    width: 500px;
+    height: auto;
+    animation: moveTrain 20s linear infinite;
+  }
+  /* Keyframes */
+  @keyframes moveTrain {
+    from {
+      transform: translateX(100vw);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  footer {
+    padding-bottom: 150px;
+  }
+}

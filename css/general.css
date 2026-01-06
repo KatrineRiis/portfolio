@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.logo {
+  position: fixed;
+  top: -5px;
+  width: 90px;
+  height: auto;
+  z-index: 1000;
+}
+
+.logo:hover {
+  filter: sepia(1) hue-rotate(300deg) saturate(4);
+}
+
+footer {
+  font-family: "tiny";
+  font-size: 0.7rem;
+  background-color: #e88097;
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-bottom: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu li {
+  margin-right: -35px;
+}
+
+.menu_img {
+  width: 80px;
+  height: auto;
+}
+.menu_img:hover {
+  filter: sepia(1) hue-rotate(300deg) saturate(4);
+}
+
+nav {
+  position: absolute;
+  top: 1px;
+  right: 40px; /* or left: 40px */
+  z-index: 20; /* higher than hero image */
+}
+
+.footer_h2 {
+  margin-top: -40px;
+  color: #382d5b;
+}
+
+footer ul {
+  padding-top: 10px;
+  color: #161126;
+}
+
+footer li {
+  list-style: none;
+}
+
+.instagram {
+  width: 50px;
+  height: auto;
+  margin-left: -10px;
+}
+
+@media (min-width: 800px) {
+  .logo {
+    position: fixed;
+    top: -5px;
+    margin-left: 40px;
+    width: 120px;
+    height: auto;
+    z-index: 1000;
+  }
+
+  .menu li {
+    margin-top: 15px;
+    margin-right: -10px;
+  }
+
+  .menu_img {
+    width: 100px;
+    height: auto;
+  }
+}

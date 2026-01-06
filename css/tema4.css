@@ -1,0 +1,298 @@
+.frame_container {
+  position: relative;
+  width: 400px;
+  margin-top: 50px;
+}
+
+.frame_container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-left: 12px;
+}
+
+.frame_text {
+  position: absolute;
+  top: 35%;
+  left: 54%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+}
+
+.tema2_overskrift {
+  font-family: "tiny";
+  text-align: center;
+  margin-top: 100px;
+  font-size: 4rem;
+  color: #ff6889;
+  text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+}
+
+.tema_overskrift {
+  font-family: "jersey";
+  text-align: center;
+  font-size: 2rem;
+  color: #ff6889;
+  text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+}
+
+.tema2_under {
+  font-family: "jersey";
+  text-align: center;
+  font-size: 2rem;
+  color: #ff6889;
+  text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+}
+
+h3 {
+  font-family: "jersey";
+  text-align: center;
+  font-size: 1.5rem;
+  color: #ff6889;
+  text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+}
+
+.tema_container {
+  background-color: aliceblue;
+  border-radius: 5%;
+  margin: 40px;
+  margin-top: 50px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+
+.tema_container_2 {
+  display: block;
+  background-color: aliceblue;
+  border-radius: 5%;
+  margin: 40px;
+  margin-top: 50px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+
+.laering_container {
+  display: block;
+  background-color: aliceblue;
+  border-radius: 5%;
+  margin: 40px;
+  margin-top: 50px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+
+.laering_overskrift {
+  font-family: "jersey";
+  font-size: 2rem;
+  color: #ff6889;
+  text-shadow: 3px 3px 0px rgba(100, 34, 54, 0.8);
+  text-align: left;
+  margin-left: 50px;
+}
+
+.laering_tekst {
+  font-family: "jersey";
+  width: 43ch;
+  margin-left: 50px;
+}
+
+.tema_overskrift {
+  text-align: left;
+  margin-left: 50px;
+}
+
+p {
+  font-family: "jersey";
+  width: 43ch;
+  margin-left: 50px;
+}
+
+.tema2_img {
+  width: 300px;
+  height: auto;
+  display: block;
+  margin-top: 20px;
+  margin-left: 23px;
+  border-style: solid;
+  border-color: #382d5b;
+}
+
+.tema2_img_flip {
+  width: 300px;
+  height: auto;
+  display: block;
+  margin-top: 20px;
+  margin-left: 23px;
+  border-style: solid;
+  border-color: #382d5b;
+}
+
+.view_site_knap {
+  width: 150px;
+  height: auto;
+  margin-left: 100px;
+  margin-top: -40px;
+}
+
+.view_site_knap:hover {
+  filter: sepia(1) hue-rotate(300deg) saturate(4);
+}
+
+.tema_knap {
+  width: 120px;
+  height: auto;
+}
+
+#pil {
+  width: 80px;
+  height: auto;
+}
+
+.tema_knap:hover {
+  filter: sepia(1) hue-rotate(300deg) saturate(4);
+}
+
+.tema_knapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  top: -50px;
+  margin-left: 11px;
+  margin-bottom: 50px;
+}
+
+.car_container {
+  position: relative;
+}
+
+.car {
+  position: absolute;
+  bottom: calc(100% - 110px);
+  left: 0;
+  z-index: 2;
+  width: 300px;
+  height: auto;
+  animation: moveCar 15s linear infinite;
+}
+@keyframes moveCar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+/****desktop***/
+@media (min-width: 800px) {
+  .frame_container {
+    width: 1000px;
+    margin-left: 330px;
+  }
+
+  .tema2_overskrift {
+    font-size: 10rem;
+    margin-top: 250px;
+  }
+
+  .tema2_under {
+    font-size: 3.5rem;
+  }
+
+  h3 {
+    font-size: 2.5rem;
+  }
+
+  p {
+    font-size: 2rem;
+    width: 60ch;
+  }
+
+  .tema_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  .tema_overskrift {
+    font-size: 3rem;
+  }
+
+  .tema_text_2 {
+    padding: 20px;
+  }
+
+  .tema_img {
+    margin-top: 120px;
+    margin-right: 350px;
+  }
+  .tema_img img {
+    width: 700px;
+    height: auto;
+  }
+
+  .tema_container_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .laering_container {
+    margin-left: 400px;
+    margin-right: 400px;
+  }
+
+  .laering_overskrift {
+    font-size: 3.5rem;
+  }
+
+  .laering_tekst {
+    width: 65ch;
+  }
+
+  .tema_img_flip {
+    order: -1;
+  }
+
+  .tema_img_2 img {
+    width: 700px;
+    height: auto;
+    margin-right: 30px;
+    margin-top: 180px;
+  }
+
+  .tema2_img_flip {
+    width: 700px;
+    height: auto;
+    margin-top: 180px;
+    margin-left: 50px;
+  }
+
+  .view_site_knap {
+    width: 200px;
+    height: auto;
+    margin-top: -40px;
+    margin-left: 3%;
+  }
+
+  .tema_knap {
+    width: 200px;
+  }
+
+  #pil {
+    width: 150px;
+    margin-top: 10px;
+  }
+
+  .tema_knapper {
+    margin-left: 500px;
+    margin-top: 50px;
+  }
+
+  footer {
+    padding-bottom: 100px;
+  }
+}

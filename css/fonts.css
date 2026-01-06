@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "jersey";
+  src: url(../fonts/Jersey10-Regular.woff) format("woff");
+  font-weight: var(--font-weight-regular);
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "tiny";
+  src: url(../fonts/Tiny5-Regular.woff) format("woff");
+  font-weight: var(--font-weight-regular);
+  font-style: normal;
+}
